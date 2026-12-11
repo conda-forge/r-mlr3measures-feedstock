@@ -3,7 +3,7 @@
 
 package:
   name: r-mlr3measures
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e142ac2be351003e7e54c1308494fd0b1a70528bd3536d7c6a0ffaf7d2977292
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
